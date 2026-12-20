@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Battery limit — 60%
+Name[ru]=Лимит заряда — 60%
+Keywords=Conchy;Battery;Charge;Лимит;Заряд;Батарея;
+Icon=battery
+Exec=conchy-charge 60
+Terminal=false
+Categories=Settings;HardwareSettings;

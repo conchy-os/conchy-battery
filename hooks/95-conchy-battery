@@ -1,0 +1,4 @@
+#!/bin/sh
+case "$1" in
+    post|"") exec /usr/local/bin/conchy-battery power-event ;;
+esac

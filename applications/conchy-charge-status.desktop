@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Check battery limit
+Name[ru]=Узнать лимит заряда
+Keywords=Conchy;Battery;Charge;Лимит;Заряд;Батарея;
+Icon=battery
+Exec=conchy-charge status
+Terminal=false
+Categories=Settings;HardwareSettings;
