@@ -1,8 +1,14 @@
-# Лимит заряда Xiaomi TM2424
+# Conchy Battery · Xiaomi Book Pro 14
 
-Утилита рассчитана на BIOS XMAPT4B0P0A0A и модуль acpi_call из пакета Void acpi_call-dkms. При другом BIOS утилита отказывается обращаться к контроллеру. Не меняйте права доступа к /proc/acpi/call.
+Ограничьте заряд до 60 или 80 процентов, когда ноутбук работает от сети. Перед поездкой верните порог 100 процентов. Текущий порог виден в меню `;power` или по команде `conchy-charge status`.
 
-В меню Shell `;power` можно проверить порог и выбрать 60, 80 или 100%. Команды терминала — `conchy-charge status`, `conchy-charge 60`, `conchy-charge 80`, `conchy-charge 100`. Изменения требуют авторизации через polkit.
+[Conchy OS](https://github.com/conchy-os/conchy-os) · [Оболочка](https://github.com/conchy-os/conchy-shell) · [Управление питанием](https://github.com/conchy-os/conchy-idle)
+
+## Совместимость
+
+Утилита рассчитана на **Xiaomi TM2424** с BIOS `XMAPT4B0P0A0A` и модулем `acpi_call` из пакета Void `acpi_call-dkms`. При другом BIOS утилита отказывается обращаться к контроллеру. Не меняйте права доступа к `/proc/acpi/call`.
+
+Выбрать порог можно в меню Shell или командами `conchy-charge 60`, `conchy-charge 80`, `conchy-charge 100`. Изменения требуют авторизации через polkit.
 
 После успешного чтения установленного порога утилита сохраняет выбор в `/var/lib/conchy-battery/limit`. Команда `status` не меняет этот выбор. В `/run/conchy-battery/confirmed` находится последний прочитанный порог за текущую загрузку. Текущий заряд батареи может оставаться выше порога, пока она не разрядится естественным образом.
 
