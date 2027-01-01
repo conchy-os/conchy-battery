@@ -45,4 +45,11 @@ sudo install -Dm755 hooks/95-conchy-battery /etc/zzz.d/resume/95-conchy-battery
 sudo udevadm control --reload-rules
 ```
 
-В каталоге `applications/` лежат необязательные шаблоны для запуска из меню приложений. При использовании Conchy Shell достаточно встроенного меню `;power`.
+В Conchy Shell управление зарядом доступно через `;power`. Шаблоны в `applications/` содержат `NoDisplay=true`, поэтому команды не появляются в списке приложений.
+
+При необходимости установите описания команд и значки для текущего пользователя
+
+```sh
+install -Dm644 -t "${XDG_DATA_HOME:-$HOME/.local/share}/icons/hicolor/scalable/apps" icons/*.svg
+install -Dm644 -t "${XDG_DATA_HOME:-$HOME/.local/share}/applications" applications/*.desktop
+```
